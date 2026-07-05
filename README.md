@@ -13,9 +13,7 @@
 - [Gameplay](#gameplay)
 - [Controls](#controls)
 - [Features](#features)
-- [Getting Started](#getting-started)
 - [Tech Stack](#tech-stack)
-- [Screenshots](#screenshots)
 - [Credits](#credits)
 
 ---
@@ -93,25 +91,6 @@ The game uses a **Character Controller** for movement and **raycasting** for int
 
 ---
 
-## Getting Started
-
-### Requirements
-
-- Unity Editor `6000.0.60f1` (check `ProjectSettings/ProjectVersion.txt` for the exact version)
-- A Windows, macOS, or Linux machine capable of running Unity
-
-### Run the project
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ICEQ-JO/unity-marvinTheGame-C-.git
-   ```
-2. Open the cloned folder in **Unity Hub**.
-3. Open the project with the recommended Unity version.
-4. Open the main scene and press **Play**.
-
----
-
 ## Tech Stack
 
 - **Engine:** Unity
@@ -125,24 +104,8 @@ The game uses a **Character Controller** for movement and **raycasting** for int
 
 ---
 
-## Screenshots
-
-| Title | Story & Concept |
-|---|---|
-| ![Saving The Marvins](readme_images/saving_the_marvins.png) | ![Story & Concept](readme_images/story_and_concept.png) |
-
-| Introduction |
-|---|
-| ![Introduction](readme_images/introduction.png) |
-
----
-
 ## Credits
 
-- **Presented by:** Khalid Khudari
+- **Made by:** Khalid Khudari
 - **Project:** Saving The Marvins
-- Built as an educational game project using Unity and C#.
-
----
-
-Feel free to fork, contribute, or use this project as a base for your own educational games!
+- Made for the Game Development course.
